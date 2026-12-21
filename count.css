@@ -1,0 +1,23 @@
+[data-follower-count] {
+  display: inline-block;
+  align-self: center;
+  flex: none;
+  margin-inline-start: .267em;
+  white-space: pre;
+  direction: ltr;
+  unicode-bidi: isolate;
+  cursor: default;
+}
+[data-follower-count] > svg {
+  display: inline-block;
+  vertical-align: -.13em;
+  width: .94em;
+  height: .94em;
+  flex: none;
+  margin-inline-end: .2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
