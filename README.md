@@ -2,6 +2,17 @@
 
 This Chrome extension displays a small follower icon and a compact count next to each author’s handle on X posts and replies. Hover over the count to see the full number.
 
+![Four circled follower counts on X. Gold 6.5M, violet 67.4K, slate 49, and blue 5.2K.](follower-ranges.png)
+
+The red circles mark the counts in this [example thread](https://x.com/scaling01/status/2133340218250211542). They appear only in the screenshot.
+
+| Followers | Color |
+| --- | --- |
+| Under 1,000 | Slate |
+| 1,000 to 9,999 | Sky blue |
+| 10,000 to 999,999 | Violet |
+| 1,000,000 or more | Gold |
+
 ## Install in Chrome
 
 1. Select **Code → Download ZIP** on GitHub.

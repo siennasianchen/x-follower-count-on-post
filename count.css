@@ -8,7 +8,7 @@
   unicode-bidi: isolate;
   cursor: default;
 }
-[data-follower-count] > svg {
+[data-follower-count] svg {
   display: inline-block;
   vertical-align: -.13em;
   width: .94em;
@@ -21,3 +21,13 @@
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
+/* Keep the separator neutral. Only the icon and number take the accent. */
+[data-count-tier="slate"]  { --count-ink: #536471; --count-night: #9ba9b4; }
+[data-count-tier="sky"]    { --count-ink: #0071b5; --count-night: #53baff; }
+[data-count-tier="violet"] { --count-ink: #7540bf; --count-night: #bb99ff; }
+[data-count-tier="gold"]   { --count-ink: #936000; --count-night: #ffbf43; }
+[data-follower-count] > span { color: var(--count-ink); }
+[data-follower-count][data-count-theme="dark"] > span { color: var(--count-night); }
+[data-follower-count][data-count-tier="gold"] > span { font-weight: 600; }
+[data-follower-count][data-count-tier="gold"] svg { stroke-width: 2.15; }
